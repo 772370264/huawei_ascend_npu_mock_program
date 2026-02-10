@@ -1,0 +1,14 @@
+server:
+  port: 9401
+  metricsPath: /metrics
+
+simulator:
+  npuCount: 8
+  modelName: "Atlas 910"
+  updateInterval: 5s
+  namespace: "default"
+  containerNames:
+    - "training-job-0"
+    - "training-job-1"
+    - "inference-service-0"
+    - "inference-service-1"
